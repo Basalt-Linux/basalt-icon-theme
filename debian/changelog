@@ -1,3 +1,10 @@
+basalt-icon-theme (1.3.0-2) trixie; urgency=medium
+
+  * Orange folders (Tela orange variant) instead of the standard
+    blue ones, so the icons carry the Basalt colour.
+
+ -- Basalt Linux <33380679-basaltlinux@users.noreply.gitlab.com>  Mon, 16 Nov 2026 09:47:11 +0500
+
 basalt-icon-theme (1.3.0-1) trixie; urgency=medium
 
   * First release in the new per-component layout.
