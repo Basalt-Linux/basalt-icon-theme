@@ -1,3 +1,18 @@
+basalt-icon-theme (1.3.0-4) trixie; urgency=medium
+
+  * Folder icons recoloured to the Basalt orange (#FF5A00)
+    instead of the Tela orange (#ff9800).
+
+ -- Basalt Linux <33380679-basaltlinux@users.noreply.gitlab.com>  Mon, 16 Nov 2026 05:33:42 +0000
+
+basalt-icon-theme (1.3.0-3) trixie; urgency=medium
+
+  * Add the org.xfce.thunar and thunar icon names (links to the
+    file-manager icon) so the file manager no longer falls back
+    to the blue hicolor icon.
+
+ -- Basalt Linux <33380679-basaltlinux@users.noreply.gitlab.com>  Mon, 16 Nov 2026 10:05:20 +0500
+
 basalt-icon-theme (1.3.0-2) trixie; urgency=medium
 
   * Orange folders (Tela orange variant) instead of the standard
