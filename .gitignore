@@ -1,0 +1,6 @@
+debs/
+debian/.debhelper/
+debian/basalt-icon-theme/
+debian/files
+debian/*.debhelper.log
+debian/*.substvars

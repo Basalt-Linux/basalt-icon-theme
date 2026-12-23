@@ -1,13 +1,13 @@
 Source: basalt-icon-theme
-Section: misc
+Section: kde
 Priority: optional
 Maintainer: Basalt Linux
-Build-Depends: debhelper (>= 13)
-Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
 
 Package: basalt-icon-theme
 Architecture: all
-Depends: ${misc:Depends}
+Depends: ${misc:Depends}, hicolor-icon-theme
 Description: Basalt icon theme
  The Basalt Linux icon theme. Based on the Tela icon theme by
  vinceliuice (GPL-3.0).
