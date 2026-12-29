@@ -2,3 +2,9 @@
 
 %:
 	dh $@
+
+override_dh_install:
+	dh_install
+	cp -a debian/basalt-icon-theme/usr/share/icons/Basalt debian/basalt-icon-theme/usr/share/icons/Basalt-Dark
+	sed -i 's/^Name=Basalt$/Name=Basalt Dark/' debian/basalt-icon-theme/usr/share/icons/Basalt-Dark/index.theme
+	find debian/basalt-icon-theme/usr/share/icons/Basalt-Dark -type f -name '*.svg' -exec sed -i 's/#565656/#dedede/g; s/#363636/#dedede/g; s/#727272/#c8c8c8/g' {} +
