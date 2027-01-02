@@ -1,3 +1,9 @@
+basalt-icon-theme (2.4) trixie; urgency=medium
+
+  * Panel indicator colours: firewall, update and battery states.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Sat, 02 Jan 2027 16:45:00 +0500
+
 basalt-icon-theme (2.3) trixie; urgency=medium
 
   * KDE edition release: icon theme source moved to GitHub,
